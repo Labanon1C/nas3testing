@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\bin\Debug\net8.0\OverloadingActivity.exe
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\bin\Debug\net8.0\OverloadingActivity.deps.json
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\bin\Debug\net8.0\OverloadingActivity.runtimeconfig.json
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\bin\Debug\net8.0\OverloadingActivity.dll
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\bin\Debug\net8.0\OverloadingActivity.pdb
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.AssemblyInfo.cs
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.dll
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\refint\OverloadingActivity.dll
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.pdb
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\OverloadingActivity.genruntimeconfig.cache
+C:\Users\user\source\repos\OverloadingActivity\OverloadingActivity\obj\Debug\net8.0\ref\OverloadingActivity.dll

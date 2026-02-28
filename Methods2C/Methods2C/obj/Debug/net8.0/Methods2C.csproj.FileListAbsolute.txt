@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Methods2C\Methods2C\bin\Debug\net8.0\Methods2C.exe
+C:\Users\user\source\repos\Methods2C\Methods2C\bin\Debug\net8.0\Methods2C.deps.json
+C:\Users\user\source\repos\Methods2C\Methods2C\bin\Debug\net8.0\Methods2C.runtimeconfig.json
+C:\Users\user\source\repos\Methods2C\Methods2C\bin\Debug\net8.0\Methods2C.dll
+C:\Users\user\source\repos\Methods2C\Methods2C\bin\Debug\net8.0\Methods2C.pdb
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.AssemblyInfo.cs
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.dll
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\refint\Methods2C.dll
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.pdb
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\Methods2C.genruntimeconfig.cache
+C:\Users\user\source\repos\Methods2C\Methods2C\obj\Debug\net8.0\ref\Methods2C.dll
